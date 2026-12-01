@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /private
+
+Sitemap: https://canares.com/sitemap.xml
+
+# Crawl delay to be respectful (in seconds)
+Crawl-delay: 1
